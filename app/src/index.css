@@ -1,0 +1,72 @@
+@font-face {
+  font-family: 'Geist Sans';
+  src: url('/fonts/Geist-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Geist Mono';
+  src: url('/fonts/GeistMono-Variable.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 4%;
+    --foreground: 0 0% 94%;
+    --card: 0 0% 7.8%;
+    --card-foreground: 0 0% 94%;
+    --popover: 0 0% 7.8%;
+    --popover-foreground: 0 0% 94%;
+    --primary: 40 60% 56%;
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 6.7%;
+    --secondary-foreground: 0 0% 94%;
+    --muted: 0 0% 6.7%;
+    --muted-foreground: 0 0% 54%;
+    --accent: 40 60% 56%;
+    --accent-foreground: 0 0% 4%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 0 0% 100% / 0.08;
+    --input: 0 0% 100% / 0.08;
+    --ring: 40 60% 56%;
+    --radius: 0.5rem;
+
+    --bg-primary: #0A0A0A;
+    --bg-secondary: #111111;
+    --bg-card: #141414;
+    --accent-gold: #D2A050;
+    --accent-hover: #E0B060;
+    --text-primary: #F0F0F0;
+    --text-secondary: #8A8A8A;
+    --text-muted: #5A5A5A;
+    --border-subtle: rgba(255, 255, 255, 0.08);
+    --success: #4ADE80;
+    --whatsapp: #25D366;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Geist Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
