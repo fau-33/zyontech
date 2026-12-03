@@ -13,8 +13,7 @@ const API_URL = (
   process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:3333"
 ).replace(/\/$/, "");
 
-// TODO: atualizar número real
-const WHATSAPP_NUMBER = "5571999999999";
+const WHATSAPP_NUMBER = "5571999206834";
 
 const SERVICE_OPTIONS = [
   "Landing Page",
