@@ -1,69 +1,84 @@
-import Image from "next/image";
+import { MessageSquare, Search } from "lucide-react";
+import { Footer } from "@/components/Footer";
+import { Hero } from "@/components/Hero";
+import { Navbar } from "@/components/Navbar";
+import { Portfolio } from "@/components/Portfolio";
+import { Process } from "@/components/Process";
+import { Solutions } from "@/components/Solutions";
 
 export default function Home() {
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
+    <div className="min-h-screen bg-[#080B12] text-[#F5F7FF]">
+      <Navbar />
+
+      <main>
+        <Hero />
+        <Solutions />
+        <Process />
+        <Portfolio />
+
+        {/* Seção reservada: Área do Cliente (Tracker — GET /projects/:code) */}
+        <section
+          id="acompanhar"
+          className="scroll-mt-20 border-b border-[#253047] py-20 sm:py-24"
+        >
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="rounded-2xl border border-[#253047] bg-[#101622] p-8 sm:p-10">
+              <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+                <div className="max-w-xl">
+                  <p className="font-mono text-xs font-medium tracking-[0.16em] text-[#7D9EFF]">
+                    ÁREA DO CLIENTE
+                  </p>
+                  <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#F5F7FF] sm:text-3xl">
+                    Acompanhe o status do seu projeto em tempo real.
+                  </h2>
+                  <p className="mt-3 text-sm leading-relaxed text-[#99A5BC] sm:text-base">
+                    Informe o código do seu projeto (ex:{" "}
+                    <span className="font-mono text-[#7D9EFF]">ZYON01</span>)
+                    para consultar o estágio atual diretamente pela plataforma.
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-3 rounded-xl border border-[#253047] bg-[#0A101D] px-5 py-4 text-sm text-[#99A5BC]">
+                  <Search className="h-4 w-4 shrink-0 text-[#7D9EFF]" />
+                  <span>Consulta interativa em integração com a API.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Seção reservada: 03 / VAMOS CONSTRUIR JUNTOS (Formulário de Orçamento — POST /leads) */}
+        <section id="contato" className="scroll-mt-20 py-20 sm:py-24">
+          <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+            <div className="rounded-2xl border border-[#253047] bg-[#101622] p-8 sm:p-10">
+              <div className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+                <div className="max-w-xl">
+                  <p className="font-mono text-xs font-medium tracking-[0.16em] text-[#7D9EFF]">
+                    03 / VAMOS CONSTRUIR JUNTOS
+                  </p>
+                  <h2 className="mt-3 text-2xl font-semibold tracking-tight text-[#F5F7FF] sm:text-3xl">
+                    Pronto para tirar sua próxima ideia do papel?
+                  </h2>
+                  <p className="mt-3 text-sm leading-relaxed text-[#99A5BC] sm:text-base">
+                    Envie os detalhes do seu projeto pelo formulário de
+                    orçamento ou fale diretamente com nossa equipe.
+                  </p>
+                </div>
+
+                <div className="flex items-center gap-3 rounded-xl border border-[#253047] bg-[#0A101D] px-5 py-4 text-sm text-[#99A5BC]">
+                  <MessageSquare className="h-4 w-4 shrink-0 text-[#7D9EFF]" />
+                  <span>
+                    Formulário de orçamento e WhatsApp em integração com a API.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
+
+      <Footer />
     </div>
   );
 }
