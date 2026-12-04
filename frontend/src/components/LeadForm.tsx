@@ -15,7 +15,7 @@ const API_URL = (
   "https://zyontech-api.onrender.com"
 ).replace(/\/$/, "");
 
-const WHATSAPP_NUMBER = "5571999206834";
+const WHATSAPP_NUMBER = "557192068034";
 
 const SERVICE_OPTIONS = [
   "Landing Page",
