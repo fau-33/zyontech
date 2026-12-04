@@ -16,6 +16,15 @@ export const metadata: Metadata = {
   title: "ZyonTech — Estratégia. Design. Tecnologia.",
   description:
     "Criamos landing pages, sites e sistemas que conectam sua marca às oportunidades certas. Do primeiro clique à próxima grande ideia.",
+  applicationName: "ZyonTech",
+  openGraph: {
+    title: "ZyonTech — Estratégia. Design. Tecnologia.",
+    description:
+      "Criamos landing pages, sites e sistemas que conectam sua marca às oportunidades certas. Do primeiro clique à próxima grande ideia.",
+    siteName: "ZyonTech",
+    locale: "pt_BR",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
