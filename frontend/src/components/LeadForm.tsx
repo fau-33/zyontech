@@ -10,7 +10,9 @@ import {
 } from "lucide-react";
 
 const API_URL = (
-  process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:3333"
+  process.env.NEXT_PUBLIC_API_URL ||
+  process.env.NEXT_PUBLIC ||
+  "https://zyontech-api.onrender.com"
 ).replace(/\/$/, "");
 
 const WHATSAPP_NUMBER = "5571999206834";
